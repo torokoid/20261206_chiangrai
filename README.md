@@ -201,7 +201,7 @@ p.note { display: none; }
 <h2><span class="yellow">いつもの国道南下して、王立大学のプールに向かいます</span></h2>
 <a href="20261206_00007.jpeg" target="_blank"><img src="20261206_00007.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
-<h2><span class="yellow">プール入り口の花壇は植え付けが終わったところ</span></h2>
+<h2><span class="yellow">プール入り口の花壇は植え付けの真っ最中、残すは手前の部分のみ</span></h2>
 <a href="20261206_00008.jpeg" target="_blank"><img src="20261206_00008.jpeg" alt="サンプル画像" class="responsive-media"></a>
 
 <h2><span class="yellow">午後イチの時間で、まだ誰も居ません</span></h2>
